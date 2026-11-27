@@ -1,1271 +1,1315 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<meta name="google-site-verification" content="mi3GCd4N-VC_dW-g60KCE_zMDIZi9WUFmT3z7wJlR1c" />
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Pouyan Mobaseri Abed | Independent Interdisciplinary Researcher</title>
-
-  <meta name="description" content="Official academic website of Pouyan Mobaseri Abed, independent interdisciplinary researcher in management, psychology, health sciences, HSE, crisis management, artificial intelligence and sustainable development.">
-
-  <meta name="author" content="Pouyan Mobaseri Abed">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#123c35">
-
-  <link rel="canonical" href="https://pouyan-mobaseriabed.github.io/">
-  <link rel="alternate" hreflang="en" href="https://pouyan-mobaseriabed.github.io/">
-  <link rel="alternate" hreflang="fa" href="https://pouyan-mobaseriabed.github.io/">
-  <link rel="alternate" hreflang="x-default" href="https://pouyan-mobaseriabed.github.io/">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Pouyan Mobaseri Abed | Academic Website">
-  <meta property="og:description" content="Independent Interdisciplinary Researcher">
-  <meta property="og:url" content="https://pouyan-mobaseriabed.github.io/">
-  <meta property="og:site_name" content="Pouyan Mobaseri Abed">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Pouyan Mobaseri Abed">
-  <meta name="twitter:description" content="Independent Interdisciplinary Researcher">
-
-  <style>
-    :root {
-      --primary: #123c35;
-      --primary-light: #1d5b50;
-      --secondary: #c4a56b;
-      --background: #f4f6f4;
-      --surface: #ffffff;
-      --text: #26332f;
-      --muted: #687771;
-      --border: #e1e8e3;
-      --shadow: 0 8px 28px rgba(20, 55, 45, .07);
-      --radius: 15px;
-    }
-
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, Tahoma, sans-serif;
-      background: var(--background);
-      color: var(--text);
-      line-height: 1.75;
-    }
-
-    a {
-      color: var(--primary-light);
-      text-decoration: none;
-    }
-
-    a:hover {
-      color: #9b783e;
-    }
-
-    button {
-      font: inherit;
-    }
-
-    .topbar {
-      background: #0c2c27;
-      color: #fff;
-      padding: 9px 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      font-size: 12px;
-      letter-spacing: .5px;
-    }
-
-    .language-button {
-      border: 1px solid rgba(255,255,255,.45);
-      background: transparent;
-      color: white;
-      padding: 5px 13px;
-      border-radius: 20px;
-      cursor: pointer;
-    }
-
-    .hero {
-      background: linear-gradient(125deg, #10372f, #1d594d);
-      color: white;
-      padding: 75px 7% 65px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before,
-    .hero::after {
-      content: "";
-      position: absolute;
-      border: 1px solid rgba(255,255,255,.09);
-      border-radius: 50%;
-      width: 330px;
-      height: 330px;
-      pointer-events: none;
-    }
-
-    .hero::before {
-      top: -180px;
-      left: -100px;
-    }
-
-    .hero::after {
-      bottom: -230px;
-      right: -100px;
-      width: 430px;
-      height: 430px;
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      max-width: 900px;
-      margin: auto;
-    }
-
-    .eyebrow {
-      color: #e4c78e;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      font-weight: bold;
-    }
-
-    .hero h1 {
-      font-size: clamp(30px, 5vw, 48px);
-      margin: 17px 0 8px;
-      line-height: 1.3;
-    }
-
-    .hero h2 {
-      font-size: clamp(17px, 3vw, 23px);
-      color: #e7d4ad;
-      font-weight: 400;
-      margin: 10px 0;
-    }
-
-    .hero p {
-      color: #e1eae5;
-      max-width: 760px;
-      margin: 20px auto;
-      font-size: 15px;
-    }
-
-    .hero-links {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 28px;
-    }
-
-    .hero-links a {
-      color: white;
-      border: 1px solid rgba(255,255,255,.45);
-      padding: 9px 18px;
-      border-radius: 25px;
-      font-size: 13px;
-      transition: .2s;
-    }
-
-    .hero-links a:hover {
-      background: white;
-      color: var(--primary);
-    }
-
-    .container {
-      max-width: 1120px;
-      width: 90%;
-      margin: auto;
-    }
-
-    .navigation {
-      background: white;
-      box-shadow: var(--shadow);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .nav-inner {
-      max-width: 1120px;
-      width: 92%;
-      margin: auto;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 5px;
-      padding: 10px 0;
-    }
-
-    .navigation a {
-      color: #30443c;
-      font-size: 12px;
-      padding: 7px 11px;
-      border-radius: 20px;
-    }
-
-    .navigation a:hover {
-      background: #edf3ef;
-    }
-
-    main {
-      padding: 25px 0 60px;
-    }
-
-    section {
-      margin: 30px 0;
-      scroll-margin-top: 85px;
-    }
-
-    .section-heading {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 17px;
-    }
-
-    .section-heading::before {
-      content: "";
-      width: 5px;
-      height: 28px;
-      background: var(--secondary);
-      border-radius: 5px;
-    }
-
-    .section-heading h2 {
-      color: var(--primary);
-      font-size: 22px;
-      margin: 0;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 25px;
-      box-shadow: var(--shadow);
-      margin-bottom: 17px;
-    }
-
-    .card h3 {
-      color: var(--primary);
-      margin-top: 0;
-      margin-bottom: 10px;
-      font-size: 17px;
-    }
-
-    .muted {
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .profile-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 15px;
-    }
-
-    .profile-item {
-      background: #f7faf7;
-      border: 1px solid var(--border);
-      padding: 18px;
-      border-radius: 12px;
-      overflow-wrap: anywhere;
-    }
-
-    .profile-item strong {
-      display: block;
-      color: var(--primary);
-      margin-bottom: 7px;
-    }
-
-    .profile-item a {
-      font-size: 13px;
-      overflow-wrap: anywhere;
-    }
-
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 15px;
-    }
-
-    .tag {
-      background: #edf4ef;
-      color: #245447;
-      border: 1px solid #dce9df;
-      padding: 6px 12px;
-      border-radius: 20px;
-      font-size: 12px;
-    }
-
-    .timeline {
-      border-left: 3px solid #d8c49b;
-      padding-left: 22px;
-      margin-left: 8px;
-    }
-
-    .timeline-item {
-      margin-bottom: 24px;
-      position: relative;
-    }
-
-    .timeline-item::before {
-      content: "";
-      position: absolute;
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      background: var(--secondary);
-      left: -29px;
-      top: 8px;
-    }
-
-    .timeline-item h3 {
-      margin: 0 0 5px;
-      color: var(--primary);
-    }
-
-    .publication-tools {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin: 15px 0 20px;
-    }
-
-    .publication-tools input,
-    .publication-tools select {
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 11px 13px;
-      background: white;
-      color: var(--text);
-      min-width: 190px;
-      flex: 1;
-    }
-
-    .publication {
-      border: 1px solid var(--border);
-      background: white;
-      padding: 18px;
-      border-radius: 12px;
-      margin-bottom: 12px;
-      transition: .2s;
-    }
-
-    .publication:hover {
-      border-color: #b6c9bd;
-      transform: translateY(-2px);
-    }
-
-    .publication h4 {
-      margin: 0 0 8px;
-      color: var(--primary);
-      font-size: 15px;
-      line-height: 1.6;
-    }
-
-    .publication-meta {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .publication a {
-      display: inline-block;
-      margin-top: 9px;
-      font-size: 12px;
-      font-weight: bold;
-    }
-
-    .count-box {
-      display: inline-block;
-      background: #edf4ef;
-      color: var(--primary);
-      border-radius: 10px;
-      padding: 8px 14px;
-      font-size: 13px;
-      margin-bottom: 10px;
-    }
-
-    .contact-box {
-      background: linear-gradient(120deg, #123c35, #205b4f);
-      color: white;
-      border-radius: var(--radius);
-      padding: 30px;
-    }
-
-    .contact-box h3 {
-      color: #ead4a8;
-    }
-
-    .contact-box a {
-      color: white;
-      text-decoration: underline;
-      overflow-wrap: anywhere;
-    }
-
-    .contact-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin-top: 15px;
-    }
-
-    footer {
-      background: #0c2c27;
-      color: #d6e2dc;
-      text-align: center;
-      padding: 30px 6%;
-      font-size: 12px;
-    }
-
-    footer p {
-      margin: 6px 0;
-    }
-
-    .footer-code {
-      color: #e4c78e;
-      font-weight: bold;
-      letter-spacing: 1px;
-    }
-
-    [hidden] {
-      display: none !important;
-    }
-
-    html[dir="rtl"] body {
-      font-family: Tahoma, Arial, sans-serif;
-    }
-
-    html[dir="rtl"] .section-heading {
-      flex-direction: row;
-    }
-
-    html[dir="rtl"] .section-heading::before {
-      order: 2;
-    }
-
-    html[dir="rtl"] .timeline {
-      border-left: none;
-      border-right: 3px solid #d8c49b;
-      padding-left: 0;
-      padding-right: 22px;
-      margin-left: 0;
-      margin-right: 8px;
-    }
-
-    html[dir="rtl"] .timeline-item::before {
-      left: auto;
-      right: -29px;
-    }
-
-    html[dir="rtl"] .hero {
-      direction: rtl;
-    }
-
-    html[dir="rtl"] .card,
-    html[dir="rtl"] .publication,
-    html[dir="rtl"] .profile-item {
-      text-align: right;
-    }
-
-    @media (max-width: 650px) {
-      .hero {
-        padding: 55px 6% 45px;
-      }
-
-      .nav-inner {
-        gap: 2px;
-      }
-
-      .navigation a {
-        font-size: 11px;
-        padding: 6px 8px;
-      }
-
-      .card {
-        padding: 18px;
-      }
-
-      .section-heading h2 {
-        font-size: 19px;
-      }
-
-      .container {
-        width: 92%;
-      }
-    }
-  </style>
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Pouyan Mobaseri Abed",
-    "alternateName": "پویان مبصری عابد",
-    "url": "https://pouyan-mobaseriabed.github.io/",
-    "email": "mailto:Pouyanm2016r@gmail.com",
-    "jobTitle": "Independent Interdisciplinary Researcher",
-    "identifier": [
-      {
-        "@type": "PropertyValue",
-        "propertyID": "ORCID",
-        "value": "0009-0005-2855-5555"
-      },
-      {
-        "@type": "PropertyValue",
-        "propertyID": "Civilica Researcher ID",
-        "value": "599684"
-      },
-      {
-        "@type": "PropertyValue",
-        "propertyID": "Development Engineering Researchers Club",
-        "value": "97733276561"
-      }
-    ],
-    "sameAs": [
-      "https://orcid.org/0009-0005-2855-5555",
-      "https://civilica.com/"
-    ]
+<meta name="google-site-verification" content="mi3GCd4N-VC_dW-g60KCE_zMDIZi9WUFmT3z7wJlR1c">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Pouyan Mobaseri Abed | Independent Interdisciplinary Researcher</title>
+
+<meta name="description" content="Official academic website of Pouyan Mobaseri Abed, independent interdisciplinary researcher in management, psychology, health sciences, HSE, crisis management, artificial intelligence and sustainable development.">
+
+<meta name="author" content="Pouyan Mobaseri Abed">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#123c35">
+
+<link rel="canonical" href="https://pouyan-mobaseriabed.github.io/">
+<link rel="alternate" hreflang="en" href="https://pouyan-mobaseriabed.github.io/">
+<link rel="alternate" hreflang="fa" href="https://pouyan-mobaseriabed.github.io/">
+<link rel="alternate" hreflang="x-default" href="https://pouyan-mobaseriabed.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pouyan Mobaseri Abed | Academic Website">
+<meta property="og:description" content="Independent Interdisciplinary Researcher">
+<meta property="og:url" content="https://pouyan-mobaseriabed.github.io/">
+<meta property="og:site_name" content="Pouyan Mobaseri Abed">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Pouyan Mobaseri Abed">
+<meta name="twitter:description" content="Independent Interdisciplinary Researcher">
+
+<style>
+:root {
+  --primary: #123c35;
+  --primary-light: #1d5b50;
+  --secondary: #c4a56b;
+  --background: #f4f6f4;
+  --surface: #ffffff;
+  --text: #26332f;
+  --muted: #687771;
+  --border: #e1e8e3;
+  --shadow: 0 8px 28px rgba(20, 55, 45, .07);
+  --radius: 15px;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Tahoma, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.75;
+}
+
+a {
+  color: var(--primary-light);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #9b783e;
+}
+
+button {
+  font: inherit;
+}
+
+.topbar {
+  background: #0c2c27;
+  color: #fff;
+  padding: 9px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.language-button {
+  border: 1px solid rgba(255,255,255,.45);
+  background: transparent;
+  color: white;
+  padding: 5px 13px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(125deg, #10372f, #1d594d);
+  color: white;
+  padding: 75px 7% 65px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 50%;
+  width: 330px;
+  height: 330px;
+  pointer-events: none;
+}
+
+.hero::before {
+  top: -180px;
+  left: -100px;
+}
+
+.hero::after {
+  bottom: -230px;
+  right: -100px;
+  width: 430px;
+  height: 430px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: #e4c78e;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 17px 0 8px;
+  line-height: 1.3;
+}
+
+.hero h2 {
+  font-size: clamp(17px, 3vw, 23px);
+  color: #e7d4ad;
+  font-weight: 400;
+  margin: 10px 0;
+}
+
+.hero p {
+  color: #e1eae5;
+  max-width: 760px;
+  margin: 20px auto;
+  font-size: 15px;
+}
+
+.hero-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.hero-links a {
+  color: white;
+  border: 1px solid rgba(255,255,255,.45);
+  padding: 9px 18px;
+  border-radius: 25px;
+  font-size: 13px;
+  transition: .2s;
+}
+
+.hero-links a:hover {
+  background: white;
+  color: var(--primary);
+}
+
+.container {
+  max-width: 1120px;
+  width: 90%;
+  margin: auto;
+}
+
+.navigation {
+  background: white;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.nav-inner {
+  max-width: 1120px;
+  width: 92%;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  padding: 10px 0;
+}
+
+.navigation a {
+  color: #30443c;
+  font-size: 12px;
+  padding: 7px 11px;
+  border-radius: 20px;
+}
+
+.navigation a:hover {
+  background: #edf3ef;
+}
+
+main {
+  padding: 25px 0 60px;
+}
+
+section {
+  margin: 30px 0;
+  scroll-margin-top: 85px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.section-heading::before {
+  content: "";
+  width: 5px;
+  height: 28px;
+  background: var(--secondary);
+  border-radius: 5px;
+}
+
+.section-heading h2 {
+  color: var(--primary);
+  font-size: 22px;
+  margin: 0;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 25px;
+  box-shadow: var(--shadow);
+  margin-bottom: 17px;
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 15px;
+}
+
+.profile-item {
+  background: #f7faf7;
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+
+.profile-item strong {
+  display: block;
+  color: var(--primary);
+  margin-bottom: 7px;
+}
+
+.profile-item a {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #edf4ef;
+  color: #245447;
+  border: 1px solid #dce9df;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.timeline {
+  border-left: 3px solid #d8c49b;
+  padding-left: 22px;
+  margin-left: 8px;
+}
+
+.timeline-item {
+  margin-bottom: 24px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--secondary);
+  left: -29px;
+  top: 8px;
+}
+
+.timeline-item h3 {
+  margin: 0 0 5px;
+  color: var(--primary);
+}
+
+.publication-tools {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 15px 0 20px;
+}
+
+.publication-tools input,
+.publication-tools select {
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 11px 13px;
+  background: white;
+  color: var(--text);
+  min-width: 190px;
+  flex: 1;
+}
+
+.publication {
+  border: 1px solid var(--border);
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: .2s;
+}
+
+.publication:hover {
+  border-color: #b6c9bd;
+  transform: translateY(-2px);
+}
+
+.publication h4 {
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.publication-meta {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.publication a {
+  display: inline-block;
+  margin-top: 9px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.count-box {
+  display: inline-block;
+  background: #edf4ef;
+  color: var(--primary);
+  border-radius: 10px;
+  padding: 8px 14px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.contact-box {
+  background: linear-gradient(120deg, #123c35, #205b4f);
+  color: white;
+  border-radius: var(--radius);
+  padding: 30px;
+}
+
+.contact-box h3 {
+  color: #ead4a8;
+}
+
+.contact-box a {
+  color: white;
+  text-decoration: underline;
+  overflow-wrap: anywhere;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 15px;
+}
+
+footer {
+  background: #0c2c27;
+  color: #d6e2dc;
+  text-align: center;
+  padding: 30px 6%;
+  font-size: 12px;
+}
+
+footer p {
+  margin: 6px 0;
+}
+
+.footer-code {
+  color: #e4c78e;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html[dir="rtl"] body {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
+html[dir="rtl"] .section-heading {
+  flex-direction: row;
+}
+
+html[dir="rtl"] .section-heading::before {
+  order: 2;
+}
+
+html[dir="rtl"] .timeline {
+  border-left: none;
+  border-right: 3px solid #d8c49b;
+  padding-left: 0;
+  padding-right: 22px;
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+html[dir="rtl"] .timeline-item::before {
+  left: auto;
+  right: -29px;
+}
+
+html[dir="rtl"] .hero {
+  direction: rtl;
+}
+
+html[dir="rtl"] .card,
+html[dir="rtl"] .publication,
+html[dir="rtl"] .profile-item {
+  text-align: right;
+}
+
+@media (max-width: 650px) {
+  .hero {
+    padding: 55px 6% 45px;
   }
-  </script>
+
+  .nav-inner {
+    gap: 2px;
+  }
+
+  .navigation a {
+    font-size: 11px;
+    padding: 6px 8px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+
+  .container {
+    width: 92%;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Pouyan Mobaseri Abed",
+  "alternateName": "پویان مبصری عابد",
+  "url": "https://pouyan-mobaseriabed.github.io/",
+  "email": "mailto:Pouyanm2016r@gmail.com",
+  "jobTitle": "Independent Interdisciplinary Researcher",
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "0009-0005-2855-5555"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Civilica Researcher ID",
+      "value": "599684"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "Development Engineering Researchers Club",
+      "value": "97733276561"
+    }
+  ],
+  "sameAs": [
+    "https://orcid.org/0009-0005-2855-5555",
+    "https://civilica.com/"
+  ]
+}
+</script>
 </head>
 
 <body>
 
-  <div class="topbar">
-    <span data-en="OFFICIAL ACADEMIC WEBSITE"
-          data-fa="وب‌سایت رسمی پژوهشی و دانشگاهی">
-      OFFICIAL ACADEMIC WEBSITE
-    </span>
+<div class="topbar">
+  <span data-en="OFFICIAL ACADEMIC WEBSITE"
+        data-fa="وب‌سایت رسمی پژوهشی و دانشگاهی">
+    OFFICIAL ACADEMIC WEBSITE
+  </span>
 
-    <button class="language-button"
-            id="languageToggle"
-            type="button"
-            aria-label="Change language">
-      فارسی
-    </button>
+  <button class="language-button"
+          id="languageToggle"
+          type="button"
+          aria-label="Change language">
+    فارسی
+  </button>
+</div>
+
+<header class="hero">
+  <div class="hero-content">
+
+    <div class="eyebrow"
+         data-en="Independent Research Profile"
+         data-fa="پروفایل رسمی پژوهشی">
+      Independent Research Profile
+    </div>
+
+    <h1>
+      <span data-en="Pouyan Mobaseri Abed"
+            data-fa="پویان مبصری عابد">
+        Pouyan Mobaseri Abed
+      </span>
+    </h1>
+
+    <h2 data-en="Independent Interdisciplinary Researcher"
+        data-fa="پژوهشگر مستقل میان‌رشته‌ای">
+      Independent Interdisciplinary Researcher
+    </h2>
+
+    <p data-en="Researcher, academic reviewer and professional practitioner working across management, psychology, health sciences, occupational safety, emergency management, artificial intelligence and sustainable development."
+       data-fa="پژوهشگر مستقل، داور علمی و فعال حرفه‌ای در حوزه‌های مدیریت، روان‌شناسی، علوم سلامت، ایمنی و بهداشت حرفه‌ای، مدیریت بحران، هوش مصنوعی و توسعه پایدار.">
+      Researcher, academic reviewer and professional practitioner working across management, psychology, health sciences, occupational safety, emergency management, artificial intelligence and sustainable development.
+    </p>
+
+    <div class="hero-links">
+      <a href="#about" data-en="About" data-fa="درباره من">About</a>
+      <a href="#publications" data-en="Publications" data-fa="آثار پژوهشی">Publications</a>
+      <a href="#profiles" data-en="Research Profiles" data-fa="شناسه‌های پژوهشی">Research Profiles</a>
+      <a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a>
+    </div>
+
+  </div>
+</header>
+
+<nav class="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#about" data-en="About" data-fa="معرفی">About</a>
+    <a href="#education" data-en="Education" data-fa="تحصیلات">Education</a>
+    <a href="#experience" data-en="Experience" data-fa="سوابق">Experience</a>
+    <a href="#research" data-en="Research Areas" data-fa="حوزه‌های پژوهش">Research Areas</a>
+    <a href="#review" data-en="Peer Review" data-fa="داوری علمی">Peer Review</a>
+    <a href="#publications" data-en="Publications" data-fa="آثار">Publications</a>
+    <a href="#profiles" data-en="Profiles" data-fa="پروفایل‌ها">Profiles</a>
+    <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
+  </div>
+</nav>
+
+<main class="container">
+
+<section id="about">
+  <div class="section-heading">
+    <h2 data-en="Professional Profile" data-fa="معرفی حرفه‌ای">
+      Professional Profile
+    </h2>
   </div>
 
-  <header class="hero">
-    <div class="hero-content">
+  <div class="card">
+    <p data-en="Pouyan Mobaseri Abed is an independent interdisciplinary researcher whose work connects management studies, psychology, health sciences, occupational health and safety, emergency and crisis management, artificial intelligence, and sustainable development."
+       data-fa="پویان مبصری عابد پژوهشگر مستقل میان‌رشته‌ای است که فعالیت‌های پژوهشی و حرفه‌ای او حوزه‌های مدیریت، روان‌شناسی، علوم سلامت، بهداشت و ایمنی حرفه‌ای، مدیریت بحران و شرایط اضطراری، هوش مصنوعی و توسعه پایدار را به یکدیگر پیوند می‌دهد.">
+      Pouyan Mobaseri Abed is an independent interdisciplinary researcher whose work connects management studies, psychology, health sciences, occupational health and safety, emergency and crisis management, artificial intelligence, and sustainable development.
+    </p>
 
-      <div class="eyebrow"
-           data-en="Independent Research Profile"
-           data-fa="پروفایل رسمی پژوهشی">
-        Independent Research Profile
-      </div>
+    <p data-en="His professional background also includes practical experience in emergency response, rescue operations, HSE activities, occupational health services, training and coordination in industrial projects."
+       data-fa="پیشینه حرفه‌ای او همچنین شامل تجربه عملی در امداد و نجات، عملیات شرایط اضطراری، فعالیت‌های HSE، خدمات بهداشت حرفه‌ای، آموزش و هماهنگی در پروژه‌های صنعتی است.">
+      His professional background also includes practical experience in emergency response, rescue operations, HSE activities, occupational health services, training and coordination in industrial projects.
+    </p>
 
-      <h1>
-        <span data-en="Pouyan Mobaseri Abed"
-              data-fa="پویان مبصری عابد">
-          Pouyan Mobaseri Abed
-        </span>
-      </h1>
+    <p data-en="His research approach is interdisciplinary, with an emphasis on connecting theoretical perspectives to practical organizational, social and health-related challenges."
+       data-fa="رویکرد پژوهشی او میان‌رشته‌ای است و بر پیوند دادن دیدگاه‌های نظری با مسائل کاربردی سازمانی، اجتماعی و سلامت تأکید دارد.">
+      His research approach is interdisciplinary, with an emphasis on connecting theoretical perspectives to practical organizational, social and health-related challenges.
+    </p>
+  </div>
+</section>
 
-      <h2 data-en="Independent Interdisciplinary Researcher"
-          data-fa="پژوهشگر مستقل میان‌رشته‌ای">
-        Independent Interdisciplinary Researcher
-      </h2>
+<section id="education">
+  <div class="section-heading">
+    <h2 data-en="Education and Qualifications" data-fa="تحصیلات و مدارک">
+      Education and Qualifications
+    </h2>
+  </div>
 
-      <p data-en="Researcher, academic reviewer and professional practitioner working across management, psychology, health sciences, occupational safety, emergency management, artificial intelligence and sustainable development."
-         data-fa="پژوهشگر مستقل، داور علمی و فعال حرفه‌ای در حوزه‌های مدیریت، روان‌شناسی، علوم سلامت، ایمنی و بهداشت حرفه‌ای، مدیریت بحران، هوش مصنوعی و توسعه پایدار.">
-        Researcher, academic reviewer and professional practitioner working across management, psychology, health sciences, occupational safety, emergency management, artificial intelligence and sustainable development.
-      </p>
+  <div class="card">
+    <div class="timeline">
 
-      <div class="hero-links">
-        <a href="#about" data-en="About" data-fa="درباره من">About</a>
-        <a href="#publications" data-en="Publications" data-fa="آثار پژوهشی">Publications</a>
-        <a href="#profiles" data-en="Research Profiles" data-fa="شناسه‌های پژوهشی">Research Profiles</a>
-        <a href="#contact" data-en="Contact" data-fa="ارتباط">Contact</a>
-      </div>
-
-    </div>
-  </header>
-
-  <nav class="navigation" aria-label="Main navigation">
-    <div class="nav-inner">
-      <a href="#about" data-en="About" data-fa="معرفی">About</a>
-      <a href="#education" data-en="Education" data-fa="تحصیلات">Education</a>
-      <a href="#experience" data-en="Experience" data-fa="سوابق">Experience</a>
-      <a href="#research" data-en="Research Areas" data-fa="حوزه‌های پژوهش">Research Areas</a>
-      <a href="#review" data-en="Peer Review" data-fa="داوری علمی">Peer Review</a>
-      <a href="#publications" data-en="Publications" data-fa="آثار">Publications</a>
-      <a href="#profiles" data-en="Profiles" data-fa="پروفایل‌ها">Profiles</a>
-      <a href="#contact" data-en="Contact" data-fa="تماس">Contact</a>
-    </div>
-  </nav>
-
-  <main class="container">
-
-    <section id="about">
-      <div class="section-heading">
-        <h2 data-en="Professional Profile"
-            data-fa="معرفی حرفه‌ای">
-          Professional Profile
-        </h2>
-      </div>
-
-      <div class="card">
-        <p data-en="Pouyan Mobaseri Abed is an independent interdisciplinary researcher whose work connects management studies, psychology, health sciences, occupational health and safety, emergency and crisis management, artificial intelligence, and sustainable development."
-           data-fa="پویان مبصری عابد پژوهشگر مستقل میان‌رشته‌ای است که فعالیت‌های پژوهشی و حرفه‌ای او حوزه‌های مدیریت، روان‌شناسی، علوم سلامت، بهداشت و ایمنی حرفه‌ای، مدیریت بحران و شرایط اضطراری، هوش مصنوعی و توسعه پایدار را به یکدیگر پیوند می‌دهد.">
-          Pouyan Mobaseri Abed is an independent interdisciplinary researcher whose work connects management studies, psychology, health sciences, occupational health and safety, emergency and crisis management, artificial intelligence, and sustainable development.
+      <div class="timeline-item">
+        <h3>DBA</h3>
+        <p data-en="Tehran Institute of Science and Technology"
+           data-fa="مؤسسه علوم و فنون تهران">
+          Tehran Institute of Science and Technology
         </p>
-
-        <p data-en="His professional background also includes practical experience in emergency response, rescue operations, HSE activities, occupational health services, training and coordination in industrial projects."
-           data-fa="پیشینه حرفه‌ای او همچنین شامل تجربه عملی در امداد و نجات، عملیات شرایط اضطراری، فعالیت‌های HSE، خدمات بهداشت حرفه‌ای، آموزش و هماهنگی در پروژه‌های صنعتی است.">
-          His professional background also includes practical experience in emergency response, rescue operations, HSE activities, occupational health services, training and coordination in industrial projects.
-        </p>
-
-        <p data-en="His research approach is interdisciplinary, with an emphasis on connecting theoretical perspectives to practical organizational, social and health-related challenges."
-           data-fa="رویکرد پژوهشی او میان‌رشته‌ای است و بر پیوند دادن دیدگاه‌های نظری با مسائل کاربردی سازمانی، اجتماعی و سلامت تأکید دارد.">
-          His research approach is interdisciplinary, with an emphasis on connecting theoretical perspectives to practical organizational, social and health-related challenges.
+        <p class="muted"
+           data-en="Institute-issued qualification"
+           data-fa="مدرک صادرشده از مؤسسه">
+          Institute-issued qualification
         </p>
       </div>
-    </section>
 
-    <section id="education">
-      <div class="section-heading">
-        <h2 data-en="Education and Qualifications"
-            data-fa="تحصیلات و مدارک">
-          Education and Qualifications
-        </h2>
-      </div>
-
-      <div class="card">
-        <div class="timeline">
-
-          <div class="timeline-item">
-            <h3>DBA</h3>
-            <p data-en="Tehran University of Science and Technology"
-               data-fa="مؤسسه علوم و فنون تهران">
-              Tehran University of Science and Technology
-            </p>
-            <p class="muted"
-               data-en="Institute-issued qualification"
-               data-fa="مدرک صادرشده از مؤسسه">
-              Institute-issued qualification
-            </p>
-          </div>
-
-          <div class="timeline-item">
-            <h3>MBA</h3>
-            <p data-en="Tehran University of Science and Technology"
-               data-fa="مؤسسه علوم و فنون تهران">
-              Tehran University of Science and Technology
-            </p>
-            <p class="muted"
-               data-en="Institute-issued qualification"
-               data-fa="مدرک صادرشده از مؤسسه">
-              Institute-issued qualification
-            </p>
-          </div>
-
-          <div class="timeline-item">
-            <h3 data-en="Bachelor's Degree"
-                data-fa="کارشناسی">
-              Bachelor's Degree
-            </h3>
-            <p data-en="Natural Disaster Management"
-               data-fa="مدیریت بحران‌های طبیعی">
-              Natural Disaster Management
-            </p>
-            <p data-en="University of Applied Science and Technology – Gilan Red Crescent Branch"
-               data-fa="دانشگاه جامع علمی‌کاربردی – شعبه جمعیت هلال‌احمر گیلان">
-              University of Applied Science and Technology – Gilan Red Crescent Branch
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="section-heading">
-        <h2 data-en="Professional Experience"
-            data-fa="سوابق حرفه‌ای">
-          Professional Experience
-        </h2>
-      </div>
-
-      <div class="card">
-        <div class="timeline">
-
-          <div class="timeline-item">
-            <h3 data-en="Oil, Gas and Petrochemical Projects"
-                data-fa="پروژه‌های نفت، گاز و پتروشیمی">
-              Oil, Gas and Petrochemical Projects
-            </h3>
-
-            <p class="muted"
-               data-en="October 2021 – October 2025"
-               data-fa="مهر ۱۴۰۰ تا مهر ۱۴۰۴">
-              October 2021 – October 2025
-            </p>
-
-            <p data-en="Medical Unit Specialist / Medical Unit Manager and HSE Expert"
-               data-fa="متخصص واحد بهداشت و درمان / مدیر واحد بهداشت و درمان و کارشناس HSE">
-              Medical Unit Specialist / Medical Unit Manager and HSE Expert
-            </p>
-
-            <p data-en="Professional responsibilities included occupational health services, health and safety training, coordination between employer and contractor, toolbox meetings (TBM), safety documentation, incident and near-miss reporting, corrective actions, and monitoring of health-related services in industrial projects."
-               data-fa="مسئولیت‌های حرفه‌ای شامل خدمات بهداشت حرفه‌ای، آموزش سلامت و ایمنی، هماهنگی میان کارفرما و پیمانکار، جلسات ایمنی و TBM، مستندسازی ایمنی، ثبت حوادث و شبه‌حوادث، پیگیری اقدامات اصلاحی و نظارت بر خدمات مرتبط با سلامت در پروژه‌های صنعتی بوده است.">
-              Professional responsibilities included occupational health services, health and safety training, coordination between employer and contractor, toolbox meetings (TBM), safety documentation, incident and near-miss reporting, corrective actions, and monitoring of health-related services in industrial projects.
-            </p>
-          </div>
-
-          <div class="timeline-item">
-            <h3 data-en="Emergency Response and Rescue Activities"
-                data-fa="فعالیت‌های امداد و نجات و شرایط اضطراری">
-              Emergency Response and Rescue Activities
-            </h3>
-
-            <p class="muted"
-               data-en="2002 – Present"
-               data-fa="از سال ۱۳۸۱ تاکنون">
-              2002 – Present
-            </p>
-
-            <p data-en="Practical involvement in emergency response and rescue activities, including road incidents, mountain rescue, flood-related emergencies, emergency preparedness and training."
-               data-fa="فعالیت عملی در امداد و نجات و پاسخ به شرایط اضطراری، شامل حوادث جاده‌ای، امداد کوهستان، حوادث مرتبط با سیل، آمادگی اضطراری و آموزش.">
-              Practical involvement in emergency response and rescue activities, including road incidents, mountain rescue, flood-related emergencies, emergency preparedness and training.
-            </p>
-
-            <p data-en="Experience also includes delivering and supporting rescue and emergency response training in different projects and settings."
-               data-fa="این سوابق شامل ارائه و پشتیبانی از آموزش‌های امداد و نجات و پاسخ به شرایط اضطراری در پروژه‌ها و محیط‌های مختلف نیز می‌شود.">
-              Experience also includes delivering and supporting rescue and emergency response training in different projects and settings.
-            </p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="research">
-      <div class="section-heading">
-        <h2 data-en="Research Interests"
-            data-fa="حوزه‌های مورد علاقه پژوهشی">
-          Research Interests
-        </h2>
-      </div>
-
-      <div class="card">
-        <p data-en="Research activities and interests cover the following interdisciplinary fields:"
-           data-fa="فعالیت‌ها و علایق پژوهشی در حوزه‌های میان‌رشته‌ای زیر قرار می‌گیرند:">
-          Research activities and interests cover the following interdisciplinary fields:
+      <div class="timeline-item">
+        <h3>MBA</h3>
+        <p data-en="Tehran Institute of Science and Technology"
+           data-fa="مؤسسه علوم و فنون تهران">
+          Tehran Institute of Science and Technology
         </p>
-
-        <div class="tag-list">
-          <span class="tag" data-en="Management and Business" data-fa="مدیریت و کسب‌وکار">Management and Business</span>
-          <span class="tag" data-en="Psychology and Counseling" data-fa="روان‌شناسی و مشاوره">Psychology and Counseling</span>
-          <span class="tag" data-en="Mental Health" data-fa="سلامت روان">Mental Health</span>
-          <span class="tag" data-en="Family and Marriage Studies" data-fa="مطالعات خانواده و ازدواج">Family and Marriage Studies</span>
-          <span class="tag" data-en="Health Sciences" data-fa="علوم سلامت">Health Sciences</span>
-          <span class="tag" data-en="Occupational Health" data-fa="بهداشت حرفه‌ای">Occupational Health</span>
-          <span class="tag" data-en="HSE" data-fa="ایمنی، بهداشت و محیط زیست">HSE</span>
-          <span class="tag" data-en="Crisis and Disaster Management" data-fa="مدیریت بحران و بلایا">Crisis and Disaster Management</span>
-          <span class="tag" data-en="Emergency and Rescue Management" data-fa="مدیریت امداد و نجات">Emergency and Rescue Management</span>
-          <span class="tag" data-en="Artificial Intelligence Applications" data-fa="کاربردهای هوش مصنوعی">Artificial Intelligence Applications</span>
-          <span class="tag" data-en="Renewable Energy" data-fa="انرژی‌های تجدیدپذیر">Renewable Energy</span>
-          <span class="tag" data-en="Sustainable Architecture" data-fa="معماری پایدار">Sustainable Architecture</span>
-          <span class="tag" data-en="Urban Identity" data-fa="هویت شهری">Urban Identity</span>
-          <span class="tag" data-en="Sports and Health" data-fa="ورزش و سلامت">Sports and Health</span>
-          <span class="tag" data-en="Sustainable Development" data-fa="توسعه پایدار">Sustainable Development</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="review">
-      <div class="section-heading">
-        <h2 data-en="Academic Peer Review"
-            data-fa="داوری علمی">
-          Academic Peer Review
-        </h2>
+        <p class="muted"
+           data-en="Institute-issued qualification"
+           data-fa="مدرک صادرشده از مؤسسه">
+          Institute-issued qualification
+        </p>
       </div>
 
-      <div class="card">
-        <h3 data-en="Scientific Reviewer"
-            data-fa="داور علمی">
-          Scientific Reviewer
+      <div class="timeline-item">
+        <h3 data-en="Bachelor's Degree" data-fa="کارشناسی">
+          Bachelor's Degree
         </h3>
-
-        <p data-en="Participation in academic peer-review and evaluation activities in interdisciplinary research areas, including education, psychology, management and related fields."
-           data-fa="مشارکت در فعالیت‌های داوری و ارزیابی علمی آثار پژوهشی در حوزه‌های میان‌رشته‌ای، از جمله آموزش، روان‌شناسی، مدیریت و زمینه‌های مرتبط.">
-          Participation in academic peer-review and evaluation activities in interdisciplinary research areas, including education, psychology, management and related fields.
+        <p data-en="Natural Disaster Management"
+           data-fa="مدیریت بحران‌های طبیعی">
+          Natural Disaster Management
         </p>
-
-        <p data-en="Peer-review activities are presented separately from editorial-board membership or journal editorship."
-           data-fa="فعالیت‌های داوری علمی از عضویت در هیئت تحریریه یا سردبیری نشریات تفکیک شده‌اند.">
-          Peer-review activities are presented separately from editorial-board membership or journal editorship.
+        <p data-en="University of Applied Science and Technology – Gilan Red Crescent Branch"
+           data-fa="دانشگاه جامع علمی‌کاربردی – شعبه جمعیت هلال‌احمر گیلان">
+          University of Applied Science and Technology – Gilan Red Crescent Branch
         </p>
       </div>
-    </section>
 
-    <section id="publications">
-      <div class="section-heading">
-        <h2 data-en="Research Publications and Works"
-            data-fa="آثار و فعالیت‌های پژوهشی">
-          Research Publications and Works
-        </h2>
-      </div>
+    </div>
+  </div>
+</section>
 
-      <div class="card">
+<section id="experience">
+  <div class="section-heading">
+    <h2 data-en="Professional Experience" data-fa="سوابق حرفه‌ای">
+      Professional Experience
+    </h2>
+  </div>
 
-        <div class="count-box">
-          <strong>23</strong>
-          <span data-en="Research works listed in ORCID"
-                data-fa="اثر پژوهشی ثبت‌شده در ORCID">
-            Research works listed in ORCID
-          </span>
-        </div>
+  <div class="card">
+    <div class="timeline">
 
-        <p data-en="The following list presents 23 research works recorded in the research profile. The list includes conference and other research contributions and should not be interpreted as 23 journal articles."
-           data-fa="فهرست زیر شامل ۲۳ اثر پژوهشی ثبت‌شده در پروفایل پژوهشی است. این فهرست شامل آثار کنفرانسی و سایر مشارکت‌های پژوهشی است و نباید به‌عنوان ۲۳ مقاله چاپ‌شده در نشریات علمی تلقی شود.">
-          The following list presents 23 research works recorded in the research profile. The list includes conference and other research contributions and should not be interpreted as 23 journal articles.
-        </p>
-
-        <div class="publication-tools">
-          <input
-            type="search"
-            id="publicationSearch"
-            placeholder="Search research works..."
-            aria-label="Search publications">
-
-          <select id="publicationCategory" aria-label="Filter publications">
-            <option value="all" data-en="All fields" data-fa="همه حوزه‌ها">All fields</option>
-            <option value="psychology" data-en="Psychology and Mental Health" data-fa="روان‌شناسی و سلامت روان">Psychology and Mental Health</option>
-            <option value="sustainability" data-en="Management and Sustainability" data-fa="مدیریت و توسعه پایدار">Management and Sustainability</option>
-            <option value="health" data-en="Health and HSE" data-fa="سلامت و HSE">Health and HSE</option>
-          </select>
-        </div>
-
-        <div id="publicationList" aria-live="polite"></div>
+      <div class="timeline-item">
+        <h3 data-en="Oil, Gas and Petrochemical Projects"
+            data-fa="پروژه‌های نفت، گاز و پتروشیمی">
+          Oil, Gas and Petrochemical Projects
+        </h3>
 
         <p class="muted"
-           data-en="For the complete and updated bibliographic record, consult the ORCID profile."
-           data-fa="برای مشاهده اطلاعات کامل و به‌روزرسانی‌شده آثار، به پروفایل ORCID مراجعه کنید.">
-          For the complete and updated bibliographic record, consult the ORCID profile.
+           data-en="October 2021 – October 2025"
+           data-fa="مهر ۱۴۰۰ تا مهر ۱۴۰۴">
+          October 2021 – October 2025
         </p>
 
-        <a href="https://orcid.org/0009-0005-2855-5555"
-           target="_blank"
-           rel="noopener noreferrer"
-           data-en="View complete ORCID research record"
-           data-fa="مشاهده فهرست کامل آثار در ORCID">
-          View complete ORCID research record
-        </a>
+        <p data-en="Medical Unit Specialist / Medical Unit Manager and HSE Expert"
+           data-fa="متخصص واحد بهداشت و درمان / مدیر واحد بهداشت و درمان و کارشناس HSE">
+          Medical Unit Specialist / Medical Unit Manager and HSE Expert
+        </p>
 
-      </div>
-    </section>
-
-    <section id="profiles">
-      <div class="section-heading">
-        <h2 data-en="Academic and Research Profiles"
-            data-fa="شناسه‌ها و پروفایل‌های پژوهشی">
-          Academic and Research Profiles
-        </h2>
-      </div>
-
-      <div class="profile-grid">
-
-        <div class="profile-item">
-          <strong>ORCID</strong>
-          <a href="https://orcid.org/0009-0005-2855-5555"
-             target="_blank"
-             rel="noopener noreferrer">
-            0009-0005-2855-5555
-          </a>
-        </div>
-
-        <div class="profile-item">
-          <strong>Civilica Researcher ID</strong>
-          <a href="https://civilica.com/"
-             target="_blank"
-             rel="noopener noreferrer">
-            599684
-          </a>
-          <p class="muted">Dr. Pouyan Mobaseri Abed</p>
-        </div>
-
-        <div class="profile-item">
-          <strong>Zenodo</strong>
-          <a href="https://zenodo.org/"
-             target="_blank"
-             rel="noopener noreferrer"
-             data-en="Research repository"
-             data-fa="مخزن آثار پژوهشی">
-            Research repository
-          </a>
-        </div>
-
-        <div class="profile-item">
-          <strong data-en="Development Engineering Researchers Club"
-                  data-fa="باشگاه پژوهشگران مهندسی توسعه">
-            Development Engineering Researchers Club
-          </strong>
-
-          <p class="muted"
-             data-en="Unique Identification Code"
-             data-fa="کد یکتای شناسایی">
-            Unique Identification Code
-          </p>
-
-          <strong class="footer-code">97733276561</strong>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="collaboration">
-      <div class="section-heading">
-        <h2 data-en="Research Collaboration"
-            data-fa="همکاری‌های پژوهشی">
-          Research Collaboration
-        </h2>
-      </div>
-
-      <div class="card">
-        <p data-en="Open to academic and interdisciplinary collaboration, research projects, scientific review, knowledge exchange, professional consultation and research-based initiatives in relevant fields."
-           data-fa="آماده همکاری‌های علمی و میان‌رشته‌ای، مشارکت در پروژه‌های پژوهشی، داوری علمی، تبادل دانش، مشاوره تخصصی و فعالیت‌های مبتنی بر پژوهش در حوزه‌های مرتبط هستم.">
-          Open to academic and interdisciplinary collaboration, research projects, scientific review, knowledge exchange, professional consultation and research-based initiatives in relevant fields.
+        <p data-en="Professional responsibilities included occupational health services, health and safety training, coordination between employer and contractor, toolbox meetings (TBM), safety documentation, incident and near-miss reporting, corrective actions, and monitoring of health-related services in industrial projects."
+           data-fa="مسئولیت‌های حرفه‌ای شامل خدمات بهداشت حرفه‌ای، آموزش سلامت و ایمنی، هماهنگی میان کارفرما و پیمانکار، جلسات ایمنی و TBM، مستندسازی ایمنی، ثبت حوادث و شبه‌حوادث، پیگیری اقدامات اصلاحی و نظارت بر خدمات مرتبط با سلامت در پروژه‌های صنعتی بوده است.">
+          Professional responsibilities included occupational health services, health and safety training, coordination between employer and contractor, toolbox meetings (TBM), safety documentation, incident and near-miss reporting, corrective actions, and monitoring of health-related services in industrial projects.
         </p>
       </div>
-    </section>
 
-    <section id="contact">
-      <div class="section-heading">
-        <h2 data-en="Contact"
-            data-fa="اطلاعات ارتباطی">
-          Contact
-        </h2>
-      </div>
-
-      <div class="contact-box">
-        <h3 data-en="Academic and Professional Contact"
-            data-fa="ارتباطات علمی و حرفه‌ای">
-          Academic and Professional Contact
+      <div class="timeline-item">
+        <h3 data-en="Emergency Response and Rescue Activities"
+            data-fa="فعالیت‌های امداد و نجات و شرایط اضطراری">
+          Emergency Response and Rescue Activities
         </h3>
 
-        <p data-en="For research collaboration, academic correspondence, peer-review activities and professional inquiries:"
-           data-fa="برای همکاری پژوهشی، مکاتبات علمی، فعالیت‌های داوری و ارتباطات حرفه‌ای:">
-          For research collaboration, academic correspondence, peer-review activities and professional inquiries:
+        <p class="muted"
+           data-en="2002 – Present"
+           data-fa="از سال ۱۳۸۱ تاکنون">
+          2002 – Present
         </p>
 
-        <div class="contact-links">
-          <a href="mailto:Pouyanm2016r@gmail.com">
-            Pouyanm2016r@gmail.com
-          </a>
+        <p data-en="Practical involvement in emergency response and rescue activities, including road incidents, mountain rescue, flood-related emergencies, emergency preparedness and training."
+           data-fa="فعالیت عملی در امداد و نجات و پاسخ به شرایط اضطراری، شامل حوادث جاده‌ای، امداد کوهستان، حوادث مرتبط با سیل، آمادگی اضطراری و آموزش.">
+          Practical involvement in emergency response and rescue activities, including road incidents, mountain rescue, flood-related emergencies, emergency preparedness and training.
+        </p>
 
-          <a href="https://orcid.org/0009-0005-2855-5555"
-             target="_blank"
-             rel="noopener noreferrer">
-            ORCID Profile
-          </a>
-
-          <a href="https://civilica.com/"
-             target="_blank"
-             rel="noopener noreferrer">
-            Civilica
-          </a>
-        </div>
+        <p data-en="Experience also includes delivering and supporting rescue and emergency response training in different projects and settings."
+           data-fa="این سوابق شامل ارائه و پشتیبانی از آموزش‌های امداد و نجات و پاسخ به شرایط اضطراری در پروژه‌ها و محیط‌های مختلف نیز می‌شود.">
+          Experience also includes delivering and supporting rescue and emergency response training in different projects and settings.
+        </p>
       </div>
-    </section>
 
-  </main>
+    </div>
+  </div>
+</section>
 
-  <footer>
-    <p>
-      <strong>Pouyan Mobaseri Abed</strong>
+<section id="research">
+  <div class="section-heading">
+    <h2 data-en="Research Interests" data-fa="حوزه‌های مورد علاقه پژوهشی">
+      Research Interests
+    </h2>
+  </div>
+
+  <div class="card">
+    <p data-en="Research activities and interests cover the following interdisciplinary fields:"
+       data-fa="فعالیت‌ها و علایق پژوهشی در حوزه‌های میان‌رشته‌ای زیر قرار می‌گیرند:">
+      Research activities and interests cover the following interdisciplinary fields:
     </p>
 
-    <p data-en="Independent Interdisciplinary Researcher"
-       data-fa="پژوهشگر مستقل میان‌رشته‌ای">
-      Independent Interdisciplinary Researcher
+    <div class="tag-list">
+      <span class="tag" data-en="Management and Business" data-fa="مدیریت و کسب‌وکار">Management and Business</span>
+      <span class="tag" data-en="Psychology and Counseling" data-fa="روان‌شناسی و مشاوره">Psychology and Counseling</span>
+      <span class="tag" data-en="Mental Health" data-fa="سلامت روان">Mental Health</span>
+      <span class="tag" data-en="Family and Marriage Studies" data-fa="مطالعات خانواده و ازدواج">Family and Marriage Studies</span>
+      <span class="tag" data-en="Health Sciences" data-fa="علوم سلامت">Health Sciences</span>
+      <span class="tag" data-en="Occupational Health" data-fa="بهداشت حرفه‌ای">Occupational Health</span>
+      <span class="tag" data-en="HSE" data-fa="ایمنی، بهداشت و محیط زیست">HSE</span>
+      <span class="tag" data-en="Crisis and Disaster Management" data-fa="مدیریت بحران و بلایا">Crisis and Disaster Management</span>
+      <span class="tag" data-en="Emergency and Rescue Management" data-fa="مدیریت امداد و نجات">Emergency and Rescue Management</span>
+      <span class="tag" data-en="Artificial Intelligence Applications" data-fa="کاربردهای هوش مصنوعی">Artificial Intelligence Applications</span>
+      <span class="tag" data-en="Renewable Energy" data-fa="انرژی‌های تجدیدپذیر">Renewable Energy</span>
+      <span class="tag" data-en="Sustainable Architecture" data-fa="معماری پایدار">Sustainable Architecture</span>
+      <span class="tag" data-en="Urban Identity" data-fa="هویت شهری">Urban Identity</span>
+      <span class="tag" data-en="Sports and Health" data-fa="ورزش و سلامت">Sports and Health</span>
+      <span class="tag" data-en="Sustainable Development" data-fa="توسعه پایدار">Sustainable Development</span>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <div class="section-heading">
+    <h2 data-en="Academic Peer Review" data-fa="داوری علمی">
+      Academic Peer Review
+    </h2>
+  </div>
+
+  <div class="card">
+    <h3 data-en="Scientific Reviewer" data-fa="داور علمی">
+      Scientific Reviewer
+    </h3>
+
+    <p data-en="Participation in academic peer-review and evaluation activities in interdisciplinary research areas, including education, psychology, management and related fields."
+       data-fa="مشارکت در فعالیت‌های داوری و ارزیابی علمی آثار پژوهشی در حوزه‌های میان‌رشته‌ای، از جمله آموزش، روان‌شناسی، مدیریت و زمینه‌های مرتبط.">
+      Participation in academic peer-review and evaluation activities in interdisciplinary research areas, including education, psychology, management and related fields.
     </p>
 
-    <p>
-      Development Engineering Researchers Club
+    <p data-en="Peer-review activities are presented separately from editorial-board membership or journal editorship."
+       data-fa="فعالیت‌های داوری علمی از عضویت در هیئت تحریریه یا سردبیری نشریات تفکیک شده‌اند.">
+      Peer-review activities are presented separately from editorial-board membership or journal editorship.
     </p>
+  </div>
+</section>
 
-    <p class="footer-code">
-      Unique Code: 97733276561
-    </p>
+<section id="publications">
+  <div class="section-heading">
+    <h2 data-en="Research Publications and Works"
+        data-fa="آثار و فعالیت‌های پژوهشی">
+      Research Publications and Works
+    </h2>
+  </div>
 
-    <p>
-      ORCID: 0009-0005-2855-5555
-    </p>
+  <div class="card">
 
-    <p>
-      © <span id="currentYear">2026</span>
-      Pouyan Mobaseri Abed.
-      <span data-en="All rights reserved."
-            data-fa="تمامی حقوق محفوظ است.">
-        All rights reserved.
+    <div class="count-box">
+      <strong>23</strong>
+      <span data-en="Research works listed in ORCID"
+            data-fa="اثر پژوهشی ثبت‌شده در ORCID">
+        Research works listed in ORCID
       </span>
+    </div>
+
+    <p data-en="The following list presents 23 research works recorded in the research profile. The list includes conference and other research contributions and should not be interpreted as 23 journal articles."
+       data-fa="فهرست زیر شامل ۲۳ اثر پژوهشی ثبت‌شده در پروفایل پژوهشی است. این فهرست شامل آثار کنفرانسی و سایر مشارکت‌های پژوهشی است و نباید به‌عنوان ۲۳ مقاله چاپ‌شده در نشریات علمی تلقی شود.">
+      The following list presents 23 research works recorded in the research profile. The list includes conference and other research contributions and should not be interpreted as 23 journal articles.
     </p>
-  </footer>
 
-  <script>
-    "use strict";
+    <div class="publication-tools">
+      <input
+        type="search"
+        id="publicationSearch"
+        placeholder="Search research works..."
+        aria-label="Search publications">
 
-    const publications = [
-      {
-        title: "Emotional Exhaustion and Stress in Long-Term Tense Relationships with Emotional Fluctuation",
-        year: "2026",
-        category: "psychology",
-        doi: "10.5281/zenodo.23160407"
-      },
-      {
-        title: "Psychological Consequences of Emotional Abuse and Silent Treatment in Couple Relationships: An Analysis of the Impact of Humiliation, Dishonesty, and Emotional Rejection on Men's Mental Health",
-        year: "2026",
-        category: "psychology",
-        doi: "10.5281/zenodo.23159810"
-      },
-      {
-        title: "Attachment Theory and Emotional Security in Adult Marital Relationships: Analyzing the Role of Insecure Attachment Patterns in Emotional Instability and Marriage Stability",
-        year: "2026",
-        category: "psychology",
-        doi: "10.5281/zenodo.23136593"
-      },
-      {
-        title: "Psychobiology of Love: Dopaminergic Reward Systems in Intermittent Reinforcement",
-        year: "2026",
-        category: "psychology",
-        doi: "10.5281/zenodo.23136016"
-      },
-      {
-        title: "The Impact of Sleep Deprivation and Job Stress on Employees’ Productivity in Industrial Environments: A Psychological Approach",
-        year: "2026",
-        category: "psychology"
-      },
-      {
-        title: "Mental Health and Coping Skills in Modern Education",
-        year: "2026",
-        category: "psychology"
-      },
-      {
-        title: "The Impact of Social Networks and Virtual Space on Students’ Mental Health and Academic Motivation",
-        year: "2026",
-        category: "psychology"
-      },
-      {
-        title: "Mental Health in Marital Life",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "A Comprehensive Analysis of Counseling Psychology and Its Role in Enhancing Individual and Social Mental Health",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "A Psychological Analysis of Gaslighting: Symptoms, Consequences, and Coping Strategies",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "Marriage Psychology",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "Psychology in Counseling: An Analytical Study of the Modern Roles and Functions of Counselors in Mental Well-being",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "Developmental Psychology: A Contemporary Analysis of the Transformation of Mind, Behavior, and Emotion Across the Human Lifespan",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "Mental Health in the Workplace: An Essential Investment for Productivity and Well-being",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "The Impact of Online Education on the Mental Health of Students",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "The Role of Mental Health in Students' Academic Achievement",
-        year: "2025",
-        category: "psychology"
-      },
-      {
-        title: "Experiences of Sustainable Development: From Theory to Practice",
-        year: "2026",
-        category: "sustainability",
-        doi: "10.5281/zenodo.23132804"
-      },
-      {
-        title: "Architecture and Urban Identity",
-        year: "2026",
-        category: "sustainability",
-        doi: "10.5281/zenodo.23132765"
-      },
-      {
-        title: "Artificial Intelligence for Industrial Waste Reduction and Carbon Neutrality in Manufacturing",
-        year: "2025",
-        category: "sustainability",
-        doi: "10.5281/zenodo.23132670"
-      },
-      {
-        title: "Renewable Energies in Buildings: Innovative Approaches with Solar Panels and Smart Windcatchers for Sustainable Development",
-        year: "2025",
-        category: "sustainability",
-        doi: "10.5281/zenodo.23132594"
-      },
-      {
-        title: "Physical Design of the Emergency Department: A Key Factor in Reducing Medical Errors and Staff Burnout – A Narrative Review",
-        year: "2025",
-        category: "health"
-      },
-      {
-        title: "The Role of Training in Enhancing HSE in Oil and Gas Industries",
-        year: "2025",
-        category: "health"
-      },
-      {
-        title: "Diagnosis of Systemic Diseases through Tongue Pathology",
-        year: "2025",
-        category: "health"
-      }
-    ];
+      <select id="publicationCategory" aria-label="Filter publications">
+        <option value="all" data-en="All fields" data-fa="همه حوزه‌ها">All fields</option>
+        <option value="psychology" data-en="Psychology and Mental Health" data-fa="روان‌شناسی و سلامت روان">Psychology and Mental Health</option>
+        <option value="sustainability" data-en="Management and Sustainability" data-fa="مدیریت و توسعه پایدار">Management and Sustainability</option>
+        <option value="health" data-en="Health and HSE" data-fa="سلامت و HSE">Health and HSE</option>
+      </select>
+    </div>
 
-    const publicationList = document.getElementById("publicationList");
-    const searchInput = document.getElementById("publicationSearch");
-    const categorySelect = document.getElementById("publicationCategory");
+    <div id="publicationList" aria-live="polite"></div>
 
-    function getLanguage() {
-      return document.documentElement.lang === "fa" ? "fa" : "en";
+    <p class="muted"
+       data-en="For the complete and updated bibliographic record, consult the ORCID profile."
+       data-fa="برای مشاهده اطلاعات کامل و به‌روزرسانی‌شده آثار، به پروفایل ORCID مراجعه کنید.">
+      For the complete and updated bibliographic record, consult the ORCID profile.
+    </p>
+
+    <a href="https://orcid.org/0009-0005-2855-5555"
+       target="_blank"
+       rel="noopener noreferrer"
+       data-en="View complete ORCID research record"
+       data-fa="مشاهده فهرست کامل آثار در ORCID">
+      View complete ORCID research record
+    </a>
+
+  </div>
+</section>
+
+<section id="profiles">
+  <div class="section-heading">
+    <h2 data-en="Academic and Research Profiles"
+        data-fa="شناسه‌ها و پروفایل‌های پژوهشی">
+      Academic and Research Profiles
+    </h2>
+  </div>
+
+  <div class="profile-grid">
+
+    <div class="profile-item">
+      <strong>ORCID</strong>
+      <a href="https://orcid.org/0009-0005-2855-5555"
+         target="_blank"
+         rel="noopener noreferrer">
+        0009-0005-2855-5555
+      </a>
+    </div>
+
+    <div class="profile-item">
+      <strong>Civilica Researcher ID</strong>
+      <a href="https://civilica.com/"
+         target="_blank"
+         rel="noopener noreferrer">
+        599684
+      </a>
+      <p class="muted">Dr. Pouyan Mobaseri Abed</p>
+    </div>
+
+    <div class="profile-item">
+      <strong>Zenodo</strong>
+      <a href="https://zenodo.org/"
+         target="_blank"
+         rel="noopener noreferrer"
+         data-en="Research repository"
+         data-fa="مخزن آثار پژوهشی">
+        Research repository
+      </a>
+    </div>
+
+    <div class="profile-item">
+      <strong data-en="Development Engineering Researchers Club"
+              data-fa="باشگاه پژوهشگران مهندسی توسعه">
+        Development Engineering Researchers Club
+      </strong>
+
+      <p class="muted"
+         data-en="Unique Identification Code"
+         data-fa="کد یکتای شناسایی">
+        Unique Identification Code
+      </p>
+
+      <strong class="footer-code">97733276561</strong>
+    </div>
+
+  </div>
+</section>
+
+<section id="collaboration">
+  <div class="section-heading">
+    <h2 data-en="Research Collaboration" data-fa="همکاری‌های پژوهشی">
+      Research Collaboration
+    </h2>
+  </div>
+
+  <div class="card">
+    <p data-en="Open to academic and interdisciplinary collaboration, research projects, scientific review, knowledge exchange, professional consultation and research-based initiatives in relevant fields."
+       data-fa="آماده همکاری‌های علمی و میان‌رشته‌ای، مشارکت در پروژه‌های پژوهشی، داوری علمی، تبادل دانش، مشاوره تخصصی و فعالیت‌های مبتنی بر پژوهش در حوزه‌های مرتبط هستم.">
+      Open to academic and interdisciplinary collaboration, research projects, scientific review, knowledge exchange, professional consultation and research-based initiatives in relevant fields.
+    </p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-heading">
+    <h2 data-en="Contact" data-fa="اطلاعات ارتباطی">
+      Contact
+    </h2>
+  </div>
+
+  <div class="contact-box">
+    <h3 data-en="Academic and Professional Contact"
+        data-fa="ارتباطات علمی و حرفه‌ای">
+      Academic and Professional Contact
+    </h3>
+
+    <p data-en="For research collaboration, academic correspondence, peer-review activities and professional inquiries:"
+       data-fa="برای همکاری پژوهشی، مکاتبات علمی، فعالیت‌های داوری و ارتباطات حرفه‌ای:">
+      For research collaboration, academic correspondence, peer-review activities and professional inquiries:
+    </p>
+
+    <div class="contact-links">
+      <a href="mailto:Pouyanm2016r@gmail.com">
+        Pouyanm2016r@gmail.com
+      </a>
+
+      <a href="https://orcid.org/0009-0005-2855-5555"
+         target="_blank"
+         rel="noopener noreferrer">
+        ORCID Profile
+      </a>
+
+      <a href="https://civilica.com/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Civilica
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><strong>Pouyan Mobaseri Abed</strong></p>
+
+  <p data-en="Independent Interdisciplinary Researcher"
+     data-fa="پژوهشگر مستقل میان‌رشته‌ای">
+    Independent Interdisciplinary Researcher
+  </p>
+
+  <p>Development Engineering Researchers Club</p>
+
+  <p class="footer-code">Unique Code: 97733276561</p>
+
+  <p>ORCID: 0009-0005-2855-5555</p>
+
+  <p>
+    © <span id="currentYear">2026</span>
+    Pouyan Mobaseri Abed.
+    <span data-en="All rights reserved."
+          data-fa="تمامی حقوق محفوظ است.">
+      All rights reserved.
+    </span>
+  </p>
+</footer>
+
+<script>
+"use strict";
+
+const publications = [
+
+  {
+    title: "Emotional Exhaustion and Stress in Long-Term Tense Relationships with Emotional Fluctuation",
+    year: "2026",
+    category: "psychology",
+    doi: "10.5281/zenodo.23160407"
+  },
+
+  {
+    title: "Psychological Consequences of Emotional Abuse and Silent Treatment in Couple Relationships: An Analysis of the Impact of Humiliation, Dishonesty, and Emotional Rejection on Men's Mental Health",
+    year: "2026",
+    category: "psychology",
+    doi: "10.5281/zenodo.23159810"
+  },
+
+  {
+    title: "Attachment Theory and Emotional Security in Adult Marital Relationships: Analyzing the Role of Insecure Attachment Patterns in Emotional Instability and Marriage Stability",
+    year: "2026",
+    category: "psychology",
+    doi: "10.5281/zenodo.23136593"
+  },
+
+  {
+    title: "Psychobiology of Love: Dopaminergic Reward Systems in Intermittent Reinforcement",
+    year: "2026",
+    category: "psychology",
+    doi: "10.5281/zenodo.23136016"
+  },
+
+  {
+    title: "The Impact of Sleep Deprivation and Job Stress on Employees’ Productivity in Industrial Environments: A Psychological Approach",
+    year: "2026",
+    category: "psychology"
+  },
+
+  {
+    title: "Mental Health and Coping Skills in Modern Education",
+    year: "2026",
+    category: "psychology"
+  },
+
+  {
+    title: "The Impact of Social Networks and Virtual Space on Students’ Mental Health and Academic Motivation",
+    year: "2026",
+    category: "psychology"
+  },
+
+  {
+    title: "Mental Health in Marital Life",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "A Comprehensive Analysis of Counseling Psychology and Its Role in Enhancing Individual and Social Mental Health",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "A Psychological Analysis of Gaslighting: Symptoms, Consequences, and Coping Strategies",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "Marriage Psychology",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "Psychology in Counseling: An Analytical Study of the Modern Roles and Functions of Counselors in Mental Well-being",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "Developmental Psychology: A Contemporary Analysis of the Transformation of Mind, Behavior, and Emotion Across the Human Lifespan",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "Mental Health in the Workplace: An Essential Investment for Productivity and Well-being",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "The Impact of Online Education on the Mental Health of Students",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "The Role of Mental Health in Students' Academic Achievement",
+    year: "2025",
+    category: "psychology"
+  },
+
+  {
+    title: "Experiences of Sustainable Development: From Theory to Practice",
+    year: "2026",
+    category: "sustainability",
+    doi: "10.5281/zenodo.23132804"
+  },
+
+  {
+    title: "Architecture and Urban Identity",
+    year: "2026",
+    category: "sustainability",
+    doi: "10.5281/zenodo.23132765"
+  },
+
+  {
+    title: "Artificial Intelligence for Industrial Waste Reduction and Carbon Neutrality in Manufacturing",
+    year: "2025",
+    category: "sustainability",
+    doi: "10.5281/zenodo.23132670"
+  },
+
+  {
+    title: "Renewable Energies in Buildings: Innovative Approaches with Solar Panels and Smart Windcatchers for Sustainable Development",
+    year: "2025",
+    category: "sustainability",
+    doi: "10.5281/zenodo.23132594"
+  },
+
+  {
+    title: "Physical Design of the Emergency Department: A Key Factor in Reducing Medical Errors and Staff Burnout – A Narrative Review",
+    year: "2025",
+    category: "health"
+  },
+
+  {
+    title: "The Role of Training in Enhancing HSE in Oil and Gas Industries",
+    year: "2025",
+    category: "health"
+  },
+
+  {
+    title: "Diagnosis of Systemic Diseases through Tongue Pathology",
+    year: "2025",
+    category: "health"
+  },
+
+  {
+    title: "The Gut-Brain-Epigenetic Axis: The Role of Gut Microbiome in Neurobiology and Mental Health",
+    year: "2025",
+    category: "health",
+    url: "https://www.icbcongress.com/2025/Archives?o=623&lang=fa",
+    conference: "9th International Congress of Biomedical Sciences (ICB 2025)"
+  },
+
+  {
+    title: "Artificial Intelligence in Biomedical Science: From Predicting Genetic Mutations to Designing Personalized Treatments",
+    year: "2025",
+    category: "health",
+    url: "https://www.icbcongress.com/2025/Archives?o=625&lang=fa",
+    conference: "9th International Congress of Biomedical Sciences (ICB 2025)"
+  }
+
+];
+
+const publicationList = document.getElementById("publicationList");
+const searchInput = document.getElementById("publicationSearch");
+const categorySelect = document.getElementById("publicationCategory");
+
+function getLanguage() {
+  return document.documentElement.lang === "fa" ? "fa" : "en";
+}
+
+function renderPublications() {
+  const query = searchInput.value.trim().toLowerCase();
+  const category = categorySelect.value;
+
+  const filtered = publications.filter(item => {
+    const matchesQuery =
+      item.title.toLowerCase().includes(query) ||
+      item.year.includes(query) ||
+      (item.doi || "").toLowerCase().includes(query) ||
+      (item.conference || "").toLowerCase().includes(query);
+
+    const matchesCategory =
+      category === "all" || item.category === category;
+
+    return matchesQuery && matchesCategory;
+  });
+
+  publicationList.innerHTML = "";
+
+  if (filtered.length === 0) {
+    const empty = document.createElement("p");
+    empty.className = "muted";
+    empty.textContent = getLanguage() === "fa"
+      ? "اثری با این مشخصات پیدا نشد."
+      : "No research works found.";
+
+    publicationList.appendChild(empty);
+    return;
+  }
+
+  filtered.forEach((item, index) => {
+    const article = document.createElement("article");
+    article.className = "publication";
+
+    const title = document.createElement("h4");
+    title.textContent = (index + 1) + ". " + item.title;
+
+    const meta = document.createElement("div");
+    meta.className = "publication-meta";
+    meta.textContent = item.year;
+
+    article.appendChild(title);
+    article.appendChild(meta);
+
+    if (item.conference) {
+      const conference = document.createElement("div");
+      conference.className = "publication-meta";
+      conference.textContent = item.conference;
+      article.appendChild(conference);
     }
 
-    function renderPublications() {
-      const query = searchInput.value.trim().toLowerCase();
-      const category = categorySelect.value;
+    if (item.doi) {
+      const link = document.createElement("a");
+      link.href = "https://doi.org/" + item.doi;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "DOI: " + item.doi;
+      article.appendChild(link);
 
-      const filtered = publications.filter(item => {
-        const matchesQuery =
-          item.title.toLowerCase().includes(query) ||
-          item.year.includes(query) ||
-          (item.doi || "").toLowerCase().includes(query);
+    } else if (item.url) {
+      const link = document.createElement("a");
+      link.href = item.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = getLanguage() === "fa"
+        ? "مشاهده مقاله در آرشیو کنگره"
+        : "View Conference Paper";
+      article.appendChild(link);
 
-        const matchesCategory =
-          category === "all" || item.category === category;
-
-        return matchesQuery && matchesCategory;
-      });
-
-      publicationList.innerHTML = "";
-
-      if (filtered.length === 0) {
-        const empty = document.createElement("p");
-        empty.className = "muted";
-        empty.textContent = getLanguage() === "fa"
-          ? "اثری با این مشخصات پیدا نشد."
-          : "No research works found.";
-        publicationList.appendChild(empty);
-        return;
-      }
-
-      filtered.forEach((item, index) => {
-        const article = document.createElement("article");
-        article.className = "publication";
-
-        const title = document.createElement("h4");
-        title.textContent = (index + 1) + ". " + item.title;
-
-        const meta = document.createElement("div");
-        meta.className = "publication-meta";
-        meta.textContent = item.year;
-
-        article.appendChild(title);
-        article.appendChild(meta);
-
-        if (item.doi) {
-          const link = document.createElement("a");
-          link.href = "https://doi.org/" + item.doi;
-          link.target = "_blank";
-          link.rel = "noopener noreferrer";
-          link.textContent = "DOI: " + item.doi;
-          article.appendChild(link);
-        } else {
-          const profileLink = document.createElement("a");
-          profileLink.href = "https://orcid.org/0009-0005-2855-5555";
-          profileLink.target = "_blank";
-          profileLink.rel = "noopener noreferrer";
-          profileLink.textContent = getLanguage() === "fa"
-            ? "مشاهده پروفایل پژوهشی ORCID"
-            : "ORCID Research Profile";
-          article.appendChild(profileLink);
-        }
-
-        publicationList.appendChild(article);
-      });
+    } else {
+      const profileLink = document.createElement("a");
+      profileLink.href = "https://orcid.org/0009-0005-2855-5555";
+      profileLink.target = "_blank";
+      profileLink.rel = "noopener noreferrer";
+      profileLink.textContent = getLanguage() === "fa"
+        ? "مشاهده پروفایل پژوهشی ORCID"
+        : "ORCID Research Profile";
+      article.appendChild(profileLink);
     }
 
-    searchInput.addEventListener("input", renderPublications);
-    categorySelect.addEventListener("change", renderPublications);
+    publicationList.appendChild(article);
+  });
+}
 
-    const languageToggle = document.getElementById("languageToggle");
+searchInput.addEventListener("input", renderPublications);
+categorySelect.addEventListener("change", renderPublications);
 
-    function setLanguage(language) {
-      const isPersian = language === "fa";
+const languageToggle = document.getElementById("languageToggle");
 
-      document.documentElement.lang = isPersian ? "fa" : "en";
-      document.documentElement.dir = isPersian ? "rtl" : "ltr";
+function setLanguage(language) {
+  const isPersian = language === "fa";
 
-      document.querySelectorAll("[data-en][data-fa]").forEach(element => {
-        element.textContent = isPersian
-          ? element.getAttribute("data-fa")
-          : element.getAttribute("data-en");
-      });
+  document.documentElement.lang = isPersian ? "fa" : "en";
+  document.documentElement.dir = isPersian ? "rtl" : "ltr";
 
-      searchInput.placeholder = isPersian
-        ? "جست‌وجو در آثار پژوهشی..."
-        : "Search research works...";
+  document.querySelectorAll("[data-en][data-fa]").forEach(element => {
+    element.textContent = isPersian
+      ? element.getAttribute("data-fa")
+      : element.getAttribute("data-en");
+  });
 
-      languageToggle.textContent = isPersian ? "English" : "فارسی";
+  searchInput.placeholder = isPersian
+    ? "جست‌وجو در آثار پژوهشی..."
+    : "Search research works...";
 
-      renderPublications();
+  languageToggle.textContent = isPersian ? "English" : "فارسی";
 
-      try {
-        localStorage.setItem("preferredLanguage", language);
-      } catch (error) {
-        // Language preference storage is optional.
-      }
-    }
+  renderPublications();
 
-    languageToggle.addEventListener("click", () => {
-      const nextLanguage = getLanguage() === "en" ? "fa" : "en";
-      setLanguage(nextLanguage);
-    });
+  try {
+    localStorage.setItem("preferredLanguage", language);
+  } catch (error) {
+    // Language preference storage is optional.
+  }
+}
 
-    let preferredLanguage = "en";
+languageToggle.addEventListener("click", () => {
+  const nextLanguage = getLanguage() === "en" ? "fa" : "en";
+  setLanguage(nextLanguage);
+});
 
-    try {
-      const savedLanguage = localStorage.getItem("preferredLanguage");
-      if (savedLanguage === "fa" || savedLanguage === "en") {
-        preferredLanguage = savedLanguage;
-      }
-    } catch (error) {
-      // Use English when local storage is unavailable.
-    }
+let preferredLanguage = "en";
 
-    document.getElementById("currentYear").textContent =
-      new Date().getFullYear();
+try {
+  const savedLanguage = localStorage.getItem("preferredLanguage");
 
-    setLanguage(preferredLanguage);
-  </script>
+  if (savedLanguage === "fa" || savedLanguage === "en") {
+    preferredLanguage = savedLanguage;
+  }
+} catch (error) {
+  // Use English when local storage is unavailable.
+}
+
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
+
+setLanguage(preferredLanguage);
+</script>
 
 </body>
-  </html>
+    </html>
